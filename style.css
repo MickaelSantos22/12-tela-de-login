@@ -1,7 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
 }
 
 body {
@@ -13,6 +16,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
 .container {
@@ -25,7 +29,7 @@ body {
 }
 
 .left-card {
-    background-image: url(imagens/—Pngtree—elegant\ engagement\ wedding\ invitation\ with_15220390.jpg);
+    background-image: linear-gradient(rgba(25, 10, 35, 0.45), rgba(25, 10, 35, 0.45)), url(imagens/—Pngtree—elegant\ engagement\ wedding\ invitation\ with_15220390.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -33,6 +37,18 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    color: #ffffff;
+}
+
+.left-card h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.left-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.9;
 }
 
 .login-card {
@@ -75,6 +91,7 @@ body {
     padding: 0 16px 0 42px;
     outline: none;
     color: #555;
+    font-family: inherit;
 }
 
 .input-box img {
@@ -113,6 +130,7 @@ button {
     font-weight: 600;
     cursor: pointer;
     margin-top: 14px;
+    font-family: inherit;
     box-shadow: 0 8px 18px rgba(111, 77, 182, 0.25);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -140,3 +158,37 @@ button:active {
     font-weight: 600;
 }
 
+/* Celular e tablet */
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .left-card {
+        padding: 40px 28px;
+        text-align: center;
+    }
+
+    .left-card h1 {
+        font-size: 30px;
+    }
+
+    .left-card p br {
+        display: none;
+    }
+
+    .login-card {
+        padding: 40px 28px;
+    }
+
+    .login-card h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    button {
+        width: 100%;
+    }
+}
